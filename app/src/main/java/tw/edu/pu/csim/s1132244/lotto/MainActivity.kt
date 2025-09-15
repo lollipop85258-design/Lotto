@@ -12,7 +12,6 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
 import tw.edu.pu.csim.s1132244.lotto.ui.theme.LottoTheme
 
 class MainActivity : ComponentActivity() {
@@ -22,9 +21,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             LottoTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Play(
-                        modifier = Modifier.padding(innerPadding)
-                    )
+                    Play(modifier = Modifier.padding(innerPadding))
                 }
             }
         }
@@ -40,13 +37,5 @@ fun Play(modifier: Modifier = Modifier) {
         Button(onClick = { }) {
             Text("重新產生樂透碼")
         }
-    }
-}
-
-@Preview(showBackground = true)
-@Composable
-fun PreviewPlay() {
-    LottoTheme {
-        Play()
     }
 }
