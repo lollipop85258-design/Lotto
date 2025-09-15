@@ -33,7 +33,7 @@ fun Play(modifier: Modifier = Modifier) {
     val lucky = (1..100).random()
 
     Column(modifier = modifier) {
-        Text(text = "樂透數字(1-100)為 $lucky")
+        Text(text = "樂透數字:(1-100)為 $lucky")
         Button(onClick = { }) {
             Text("重新產生樂透碼")
         }
